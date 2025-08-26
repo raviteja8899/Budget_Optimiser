@@ -1,0 +1,21 @@
+{
+    "Total_Budget": "https://www.gartner.com/en/newsroom/press-releases",
+    "Compliance_Score": "https://www.isaca.org/resources",
+    "MTTD": "https://www.ibm.com/security/data-breach",
+    "MTTR": "https://www.ibm.com/security/data-breach",
+    "Phishing_Incidents": "https://apwg.org/trendsreports/",
+    "Malware_Detections": "https://www.av-test.org/en/statistics/malware/",
+    "DLP_Violations": "https://www.varonis.com/blog/data-loss-prevention",
+    "SIEM_Alerts": "https://www.sans.org/white-papers/",
+    "EDR_Threats_Blocked": "https://www.gartner.com/en/documents",
+    "Skill_Gap_Index": "https://www.isc2.org/Research",
+    "Tool_Utilization_Score": "https://www.gartner.com/en/research",
+    "Process_Maturity_Level": "https://www.cmmidev.org/",
+    "Ransomware_Exposure": "https://www.cisa.gov/resources-tools",
+    "Patch_Compliance_Rate": "https://www.qualys.com/",
+    "Cloud_Misconfigurations": "https://www.paloaltonetworks.com/resources",
+    "Zero_Trust_Adoption_Level": "https://www.nist.gov/",
+    "Data_Classification_Coverage": "https://www.iso.org/standard/31934.html",
+    "Avg_Budget_Last5Y": "Internal historical budget analysis",
+    "Avg_ROI_Last5Y": "Internal ROI analysis"
+}
